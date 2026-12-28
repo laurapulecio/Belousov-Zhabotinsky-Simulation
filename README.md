@@ -50,7 +50,7 @@ For direct dependency versions used locally, see [requirements-tested.txt](requi
 - J. J. Tyson and P. C. Fife (1980), *Target patterns in a realistic model of the Belousov–Zhabotinskii reaction*, J. Chem. Phys. 73, 2224–2237. [DOI](https://doi.org/10.1063/1.440418).
 - J. P. Keener and J. J. Tyson (1986), *Spiral waves in the Belousov-Zhabotinskii reaction*, Physica D 21, 307–324. [DOI](https://doi.org/10.1016/0167-2789(86)90007-2).
 
-**License:** [MIT](LICENSE), for repository software and associated documentation. See [authorship and provenance](AUTHORS.md). The 2023 report and third-party references are not redistributed. The 2026 extension was developed with AI assistance. Cite this project using [CITATION.cff](CITATION.cff).
+**License:** [MIT](LICENSE), for repository software and associated documentation. See [authorship and provenance](AUTHORS.md). The 2023 report and third-party references are not redistributed. Cite this project using [CITATION.cff](CITATION.cff).
 
 ### Reproduction and scope
 
