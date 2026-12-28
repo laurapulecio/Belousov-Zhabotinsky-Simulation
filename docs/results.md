@@ -44,4 +44,4 @@ See [wave.csv](../results/wave.csv).
 
 ## Scope
 
-The original three-field spatial code is missing. The report and external article are retained outside Git; this repository preserves the supplied original code and notebooks. The numerical models are nondimensional qualitative models; no experimental records or fitted diffusion coefficients are available. Before public release review authorship and licensing, run CI in a clean environment, and verify independently if experimental comparison is desired. Eleven tests passed locally.
+The original three-field spatial code is missing. The report and external article are retained outside Git; this repository preserves the supplied original code and notebooks. The numerical models are nondimensional qualitative models; no experimental records or fitted diffusion coefficients are available. The MIT license and contribution statement are included. A CI workflow is configured; its remote run must be checked separately from local tests. Independently compare with experimental data before making quantitative chemical claims. Twelve tests passed locally.

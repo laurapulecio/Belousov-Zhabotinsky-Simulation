@@ -25,7 +25,8 @@ class Oregonator:
     def equilibrium(self):
         # Positive root of u^2 + (q+f-1)u - q(1+f) = 0.
         b = self.q + self.f - 1
-        root = (np.hypot(b, 2*np.sqrt(self.q*(1+self.f))) - b)/2
+        disc = np.hypot(b, 2*np.sqrt(self.q*(1+self.f)))
+        root = 2*self.q*(1+self.f)/(disc+b) if b >= 0 else (disc-b)/2
         return np.array([root, root])
 
     def jacobian(self):

@@ -69,8 +69,9 @@ def solve(model, grid, fields, dt, duration, sample_every=1):
     if z.shape != (2, *grid.shape) or not np.all(np.isfinite(z)):
         raise ValueError("expected two finite fields matching grid")
     yield 0., z.copy()
-    for n in range(1, int(np.ceil(duration/dt-1e-12))+1):
-        t = min(n*dt, duration)
+    nsteps = max(1, int(np.ceil(duration/dt-1e-12))) if duration > 0 else 0
+    for n in range(1, nsteps+1):
+        t = duration if n == nsteps else n*dt
         step = t-(n-1)*dt
         u, v = z
         with np.errstate(over="raise", invalid="raise", divide="raise"):
@@ -79,5 +80,5 @@ def solve(model, grid, fields, dt, duration, sample_every=1):
             z = z + step*np.array([du*laplacian(u, grid)+ru, dv*laplacian(v, grid)+rv])
         if not np.all(np.isfinite(z)):
             raise FloatingPointError(f"nonfinite state at t={t}")
-        if n % sample_every == 0 or t >= duration-1e-12:
+        if n % sample_every == 0 or n == nsteps:
             yield t, z.copy()

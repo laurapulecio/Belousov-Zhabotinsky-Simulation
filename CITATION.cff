@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as follows."
+title: "Belousov–Zhabotinsky and Turing reaction–diffusion systems"
+type: software
+authors:
+  - family-names: Pulecio Barbosa
+    given-names: Laura Alejandra
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/laurapulecio/Belousov-Zhabotinsky-Simulation"
+abstract: "Reconstruction and extension of a 2023 academic numerical modelling project, covering reduced and three-variable Oregonator kinetics, reaction–diffusion equations, Turing instabilities, numerical convergence and excitation waves."
+keywords:
+  - reaction-diffusion
+  - Oregonator
+  - Turing patterns
+  - computational physics
+  - nonlinear dynamics
+  - numerical methods

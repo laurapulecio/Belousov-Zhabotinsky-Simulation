@@ -40,6 +40,15 @@ class NumericalTests(unittest.TestCase):
             np.testing.assert_allclose(result,z,atol=1e-12)
             np.testing.assert_array_equal(initial_fields(m,g), initial_fields(m,g))
 
+    def test_exact_final_time(self):
+        g = Grid(4, 4)
+        m = Turing()
+        z = initial_fields(m, g)
+        for duration in (0., 1e-16, .0100000000000001, .0105):
+            frames = list(solve(m, g, z, .001, duration, 100))
+            self.assertEqual(frames[-1][0], duration)
+            self.assertEqual(len(frames), 1 if duration == 0 else 2)
+
     def test_diffusion_limit(self):
         g = Grid(50, 50)
         m = Turing()

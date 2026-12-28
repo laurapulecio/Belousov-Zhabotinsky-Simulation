@@ -1,14 +1,12 @@
 # Recovered 2023 sources
 
-These files are preserved as supplied, including notebook outputs. They are historical artifacts, not validated or publication-ready simulations.
+The source files are preserved as supplied, including notebook outputs. They are historical artifacts, not validated or publication-ready simulations in their own right.
 
-- `patrones.py`: two-variable Oregonator reaction–diffusion model; the separately recovered `patrones(1).py` is byte-identical and is not duplicated.
-- `PatronesTurignLAPB.ipynb`: initial two-field Turing-pattern notebook.
-- `PatronesTurignLAPB_mod.ipynb`: revised boundary updates.
-- `PatronesTurignLAPB_mod-2.ipynb`: extended time horizon and saved pattern snapshots.
+- patrones.py: two-variable Oregonator reaction–diffusion model; the separately recovered patrones(1).py is byte-identical and is not duplicated.
+- PatronesTurignLAPB.ipynb: initial two-field Turing-pattern notebook.
+- PatronesTurignLAPB_mod.ipynb: revised boundary updates.
+- PatronesTurignLAPB_mod-2.ipynb: extended time horizon and saved pattern snapshots.
 
-The original academic report, *Modelado de la reacción de Beloúsov-Zhabotinski* (30 November 2023), is coauthored and is retained outside this repository pending clarification of contributions and publication permissions. It also describes a three-variable implementation whose original source has not yet been recovered. The separately supplied article by Tomeu, Salguero and Capel, *A Parallel Model for the Belousov-Zhabotinsky Oscillating Reaction with Python and Java*, is a reference, not an original project artifact; its PDF is not redistributed here.
+The original academic report, *Modelado de la reacción de Beloúsov-Zhabotinski* (30 November 2023), was coauthored and is not redistributed. It describes a three-variable implementation whose original source has not yet been recovered. The supplied article by Tomeu, Salguero and Capel is a literature reference and its PDF is not redistributed.
 
-## Validation pending
-
-Review the distinction between oscillatory or excitable reaction–diffusion waves and stationary Turing instability; consistent no-flux boundaries, random seeds, nondimensional parameters, numerical convergence, memory use, and independent verification of reported results. No license or public release has been assigned.
+Laura confirmed that she authored the archived software, which is covered by the repository's MIT license. See [authorship and provenance](../../AUTHORS.md). The 2026 code and numerical evidence are in the root of the repository; the archived notebooks are not part of the modern automated test suite.

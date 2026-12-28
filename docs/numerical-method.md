@@ -49,9 +49,9 @@ With equal diffusion, every Oregonator eigenvalue is shifted by -epsilon k²; di
 
 ## Validation scope
 
-Seven local unittest tests cover constant-field Laplacians, conservation of diffusion, cosine-mode second-order spatial consistency, equilibrium residuals, analytic Jacobians against finite differences, reproducibility, CFL rejection, linear stability, and first-order temporal convergence in a short-time experiment. This is not yet a full nonlinear convergence or experimental validation study.
+The initial seven local unittest tests cover constant-field Laplacians, conservation of diffusion, cosine-mode second-order spatial consistency, equilibrium residuals, analytic Jacobians against finite differences, reproducibility, CFL rejection, linear stability, and first-order temporal convergence in a short-time experiment. This is not yet a full nonlinear convergence or experimental validation study.
 
 ## Source context
 
-- Original coauthored 2023 report (not redistributed), with references including Field and Noyes' Oregonator framework, Annette F. Taylor's review of the oscillating reaction and J. P. Keener's *Spiral waves in the Belousov-Zhabotinskii reaction* (1986).
+- Original coauthored 2023 report (not redistributed), with references including Field and Noyes' Oregonator framework, Annette F. Taylor's review of the oscillating reaction and J. P. Keener and J. J. Tyson's *Spiral waves in the Belousov-Zhabotinskii reaction* (1986).
 - A.J. Tomeu, A.G. Salguero and M.I. Capel, *A Parallel Model for the Belousov-Zhabotinsky Oscillating Reaction with Python and Java* (supplied as background; not redistributed).

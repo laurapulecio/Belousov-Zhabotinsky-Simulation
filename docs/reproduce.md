@@ -1,6 +1,6 @@
 # Reproduce the baseline
 
-From the root of the repository (Python 3.10+ recommended):
+From the root of the repository (Python 3.12 recommended):
 
 ```sh
 python -m venv .venv
@@ -21,4 +21,12 @@ python -m rdmodel.validation --output outputs/validation
 python -m rdmodel.waves --output outputs/wave
 ```
 
-The full and reduced kinetics use SciPy Radau integration with relative tolerance 1e-9 and absolute tolerance 1e-11; SciPy 1.17.0 was used locally. requirements-tested.txt records direct dependency versions, not a transitive lockfile. Validation includes 11 tests in total.
+The full and reduced kinetics use SciPy Radau integration with relative tolerance 1e-9 and absolute tolerance 1e-11; SciPy 1.17.0 was used locally. requirements-tested.txt records direct dependency versions, not a transitive lockfile. Validation includes 12 tests in total.
+
+To verify the regenerated numerical CSV data against versioned evidence:
+
+```sh
+python scripts/check_results.py
+```
+
+CI is configured to install direct dependency versions on Python 3.12 and run every experiment. Byte equality is not required for nondeterministic SVG metadata or platform-dependent images; the comparison targets CSV values with explicit numerical tolerance.

@@ -39,7 +39,7 @@ For direct dependency versions used locally, see [requirements-tested.txt](requi
 - rdmodel/stability.py: continuous dispersion and discrete no-flux eigenmodes.
 - rdmodel/kinetics.py: reconstructed three-field and reduced ODEs with stiff integration.
 - rdmodel/experiment.py, validation.py, waves.py: repeatable experiments.
-- tests/: 11 local unit and numerical checks.
+- tests/: 12 local unit and numerical checks.
 - results/: numerical summaries and selected figures.
 - [Mathematical model and discretization](docs/numerical-method.md), [kinetic derivation](docs/kinetics.md), [reproduction instructions](docs/reproduce.md), [study guide in Spanish](docs/guia-estudio.md).
 
@@ -50,4 +50,8 @@ For direct dependency versions used locally, see [requirements-tested.txt](requi
 - J. J. Tyson and P. C. Fife (1980), *Target patterns in a realistic model of the Belousov–Zhabotinskii reaction*, J. Chem. Phys. 73, 2224–2237. [DOI](https://doi.org/10.1063/1.440418).
 - J. P. Keener and J. J. Tyson (1986), *Spiral waves in the Belousov-Zhabotinskii reaction*, Physica D 21, 307–324. [DOI](https://doi.org/10.1016/0167-2789(86)90007-2).
 
-Private development version. No public release or license selected; authorship and permissions must be reviewed before publication.
+**License:** [MIT](LICENSE), for repository software and associated documentation. See [authorship and provenance](AUTHORS.md). The 2023 report and third-party references are not redistributed. The 2026 extension was developed with AI assistance. Cite this project using [CITATION.cff](CITATION.cff).
+
+### Reproduction and scope
+
+The checked-in [automated workflow](.github/workflows/ci.yml) runs all tests and experiments and verifies the numerical CSV outputs with floating-point tolerances. A green remote workflow is separate from the recorded local validation. The software is not an experimentally calibrated chemical model or a peer-reviewed publication.
